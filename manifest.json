@@ -1,0 +1,18 @@
+{
+  "name": "Tahmid | Software Engineer",
+  "short_name": "Tahmid",
+  "description": "Software engineer building scalable full-stack web applications. Portfolio of Md. Tahmid Sarker Mahi (Tahmid Sarker).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/images/tahmid.png",
+      "sizes": "480x516",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

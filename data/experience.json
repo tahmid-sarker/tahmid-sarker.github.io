@@ -1,0 +1,54 @@
+[
+  {
+    "id": 3,
+    "position": "Fullstack Developer",
+    "company": "ALOPOTH",
+    "workMode": "Hybrid",
+    "location": "Dhaka, Bangladesh",
+    "startDate": "Dec 2026",
+    "endDate": "Present",
+    "description": "Working in frontend department, responsible for building and maintaining user interfaces, and collaborating with cross-functional teams to deliver high-quality web applications.",
+    "logo": "images/experience/alopoth.png"
+  },
+  {
+    "id": 2,
+    "position": "Frontend Developer",
+    "company": "ALOPOTH",
+    "workMode": "Hybrid",
+    "location": "Dhaka, Bangladesh",
+    "startDate": "May 2026",
+    "endDate": "Nov 2026",
+    "logo": "images/experience/alopoth.png"
+  },
+  {
+    "id": 1,
+    "position": "Intern",
+    "company": "ALOPOTH",
+    "workMode": "Hybrid",
+    "location": "Dhaka, Bangladesh",
+    "startDate": "Feb 2026",
+    "endDate": "Apr 2026",
+    "logo": "images/experience/alopoth.png"
+  },
+  {
+    "id": 4,
+    "position": "MERN Stack Developer",
+    "company": "DeshIT-BD",
+    "location": "Dhaka, Bangladesh",
+    "workMode": "On-Site",
+    "startDate": "Nov 2025",
+    "endDate": "Dec 2025",
+    "description": "Developed full-stack web applications using MongoDB, Express.js, React, and Node.js, implementing RESTful APIs and interactive client-side interfaces.",
+    "logo": "images/experience/deshit-bd.png"
+  },
+  {
+    "id": 5,
+    "position": "Trainee Web Developer",
+    "company": "Programming Hero",
+    "workMode": "Remote",
+    "startDate": "Jan 2025",
+    "endDate": "Oct 2025",
+    "description": "Completed comprehensive training in modern full-stack web technologies, building real-world projects with JavaScript, React, Node.js, and database systems.",
+    "logo": "images/experience/programming-hero.png"
+  }
+]

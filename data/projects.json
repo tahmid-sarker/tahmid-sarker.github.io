@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "title": "Bangal",
+    "description": "A local client's e-commerce platform for premium Bangladeshi organic products.",
+    "badge": "Local",
+    "images": [
+      "images/projects/bangal.png"
+    ],
+    "liveUrl": "https://bangal-bazar.web.app"
+  },
+  {
+    "id": 2,
+    "title": "Bangal Admin Panel",
+    "description": "Admin dashboard for managing Bangal's products, orders, and customers.",
+    "badge": "Local",
+    "images": [
+      "images/projects/bangal-admin.png"
+    ],
+    "liveUrl": "https://bangal-admin.web.app"
+  },
+  {
+    "id": 3,
+    "title": "Industry ERP",
+    "description": "ERP system for managing sales, purchases, inventory, and accounting.",
+    "badge": "Internal",
+    "images": [
+      "images/projects/erp-point.png"
+    ],
+    "liveUrl": "https://industry-erp.web.app",
+    "sourceUrl": "https://github.com/tahmid-sarker/erp"
+  },
+  {
+    "id": 4,
+    "title": "Wincasoft",
+    "description": "A local client's software company website.",
+    "badge": "Local",
+    "images": [
+      "images/projects/wincasoft.png"
+    ],
+    "liveUrl": "https://wincasoft.com"
+  },
+  {
+    "id": 5,
+    "title": "Wincasoft CMS",
+    "description": "Content management system for updating the Wincasoft website.",
+    "badge": "Local",
+    "images": [
+      "images/projects/wincasoft-cms.png"
+    ],
+    "liveUrl": "https://cms.wincasoft.com"
+  },
+  {
+    "id": 6,
+    "title": "AlphaTrack",
+    "description": "A German client's tracking and analytics platform for enterprise performance monitoring.",
+    "badge": "International",
+    "images": [
+      "images/projects/alphatrack.png"
+    ],
+    "liveUrl": "https://alphatrack.app"
+  },
+  {
+    "id": 7,
+    "title": "Matrimonial",
+    "description": "A matchmaking platform with user dashboard for Bengali singles and families.",
+    "badge": "Showcase",
+    "images": [
+      "images/projects/bengal-matrimony.png"
+    ],
+    "liveUrl": "https://bengal-matrimony.web.app",
+    "sourceUrl": "https://github.com/tahmid-sarker/matrimonial"
+  },
+  {
+    "id": 8,
+    "title": "Job Hunt",
+    "description": "A job portal with dashboard for job seekers and employers.",
+    "badge": "Showcase",
+    "images": [
+      "images/projects/job-hunt-sync.png"
+    ],
+    "liveUrl": "https://job-hunt-sync.web.app",
+    "sourceUrl": "https://github.com/tahmid-sarker/job-hunt"
+  },
+  {
+    "id": 9,
+    "title": "Reviewers",
+    "description": "A product rating and service review platform with user dashboard.",
+    "badge": "Showcase",
+    "images": [
+      "images/projects/rate-cloud.png"
+    ],
+    "liveUrl": "https://rate-cloud.web.app",
+    "sourceUrl": "https://github.com/tahmid-sarker/reviewers"
+  },
+  {
+    "id": 10,
+    "title": "Gardeners",
+    "description": "A marketplace connecting gardening professionals with clients.",
+    "badge": "Showcase",
+    "images": [
+      "images/projects/gardener-connect.png"
+    ],
+    "liveUrl": "https://gardener-connect.web.app",
+    "sourceUrl": "https://github.com/tahmid-sarker/gardeners"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "degree": "Master of Science",
+    "major": "Software Engineering",
+    "institution": "Daffodil International University",
+    "location": "Dhaka, Bangladesh",
+    "startDate": "Jan 2027",
+    "endDate": "Jul 2028",
+    "logo": "images/education/diu.png"
+  },
+  {
+    "id": 2,
+    "degree": "Bachelor of Science",
+    "major": "Software Engineering",
+    "institution": "Daffodil International University",
+    "location": "Dhaka, Bangladesh",
+    "startDate": "Nov 2019",
+    "endDate": "Mar 2024",
+    "logo": "images/education/diu.png"
+  },
+  {
+    "id": 3,
+    "degree": "Higher Secondary",
+    "major": "Science",
+    "institution": "Sunamganj Government College",
+    "location": "Sunamganj, Bangladesh",
+    "startDate": "Jul 2017",
+    "endDate": "Jul 2019",
+    "logo": "images/education/sgc.png"
+  },
+  {
+    "id": 4,
+    "degree": "Secondary",
+    "major": "Science",
+    "institution": "Government Jubilee High School",
+    "location": "Sunamganj, Bangladesh",
+    "startDate": "Jan 2011",
+    "endDate": "May 2017",
+    "logo": "images/education/gjhs.png"
+  }
+]
