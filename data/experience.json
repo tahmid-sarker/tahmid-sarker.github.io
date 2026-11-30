@@ -7,7 +7,7 @@
     "location": "Dhaka, Bangladesh",
     "startDate": "Dec 2026",
     "endDate": "Present",
-    "description": "Working in frontend department, responsible for building and maintaining user interfaces, and collaborating with cross-functional teams to deliver high-quality web applications.",
+    "description": "Delivering features end to end across the student web app, teacher dashboard, teacher sites and internal admin console, from the first conversation with the people who use them to integration with backend services, release and support. Working closely with backend engineers on API design, authentication and realtime messaging, and with teachers and operations teams on what to build next.",
     "logo": "images/experience/alopoth.png"
   },
   {
@@ -18,7 +18,8 @@
     "location": "Dhaka, Bangladesh",
     "startDate": "May 2026",
     "endDate": "Nov 2026",
-    "logo": "images/experience/alopoth.png"
+    "logo": "images/experience/alopoth.png",
+    "description": "Built and maintained the student web app, teacher dashboard, teacher sites and admin console. Shipped exams and quizzes, batch attendance, checkout with promo codes, messaging and notifications, blogs with moderation, and role-based admin tools, while moving the admin console to a faster single-page app and setting up shared components, automated checks and deployment pipelines."
   },
   {
     "id": 1,
@@ -28,7 +29,8 @@
     "location": "Dhaka, Bangladesh",
     "startDate": "Feb 2026",
     "endDate": "Apr 2026",
-    "logo": "images/experience/alopoth.png"
+    "logo": "images/experience/alopoth.png",
+    "description": "Started on teacher profile pages, course pages, sign-in and onboarding, bilingual support and analytics for the public teacher sites, and laid the first foundations of the internal admin console, learning to ship carefully through code review."
   },
   {
     "id": 4,

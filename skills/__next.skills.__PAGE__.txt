@@ -10,7 +10,7 @@ a:I[37457,["$1"],"default"]
 b:"/_next/static/chunks/2eck0j3-m8ash.js"
 c:I[29306,["$1","$b"],"default"]
 13:"/_next/static/chunks/2-7flfdxsgzlq.js"
-14:"/_next/static/chunks/0rzz4z-smneol.js"
+14:"/_next/static/chunks/42jjyqktpx3-p.js"
 15:I[64234,["$1","$13","$14"],"default"]
 16:I[97367,["$1"],"OutletBoundary"]
 17:"$Sreact.suspense"
@@ -22,10 +22,10 @@ c:I[29306,["$1","$b"],"default"]
 7:T908,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://tahmid-sarker.github.io/#person","name":"Md. Tahmid Sarker Mahi","alternateName":["Tahmid Sarker","Md Tahmid Sarker Mahi","Md. Tahmid Sarker","Md Tahmid Sarker","Tahmid Sarker Mahi","Mahi","tahmid-sarker"],"givenName":"Md. Tahmid","familyName":"Sarker","additionalName":"Mahi","jobTitle":"Software Engineer & Full Stack Developer","description":"Official portfolio of Md. Tahmid Sarker Mahi (Tahmid Sarker), a Software Engineer who turns real-world needs into fast, reliable, easy-to-use digital products.","url":"https://tahmid-sarker.github.io/","image":{"@type":"ImageObject","@id":"https://tahmid-sarker.github.io/#image","url":"https://tahmid-sarker.github.io/images/tahmid.png","caption":"Md. Tahmid Sarker Mahi (Tahmid Sarker)"},"email":"mailto:contact.tahmid.sarker@gmail.com","sameAs":["https://github.com/tahmid-sarker","https://www.linkedin.com/in/tahmid-sarker","https://www.facebook.com/tahmid.sarker","https://www.instagram.com/tahmid.sarker","https://www.youtube.com/@tahmid-sarker"],"worksFor":{"@type":"Organization","name":"ALOPOTH"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Daffodil International University"}],"knowsAbout":["Software Engineering","Full Stack Development","Web Development","React","Next.js","Node.js","TypeScript","JavaScript","Tailwind CSS","Express.js","MongoDB","PostgreSQL","REST APIs"]},{"@type":"WebSite","@id":"https://tahmid-sarker.github.io/#website","url":"https://tahmid-sarker.github.io/","name":"Md. Tahmid Sarker Mahi | Portfolio","alternateName":["Tahmid Sarker Portfolio","Md. Tahmid Sarker Mahi","Tahmid Sarker"],"description":"Official portfolio of Md. Tahmid Sarker Mahi (Tahmid Sarker), a Software Engineer who turns real-world needs into fast, reliable, easy-to-use digital products.","publisher":{"@id":"https://tahmid-sarker.github.io/#person"},"inLanguage":"en-US"},{"@type":"ProfilePage","@id":"https://tahmid-sarker.github.io/#webpage","url":"https://tahmid-sarker.github.io/","name":"Md. Tahmid Sarker Mahi (Tahmid Sarker) — Software Engineer Portfolio","isPartOf":{"@id":"https://tahmid-sarker.github.io/#website"},"about":{"@id":"https://tahmid-sarker.github.io/#person"},"mainEntity":{"@id":"https://tahmid-sarker.github.io/#person"},"inLanguage":"en-US"}]}e:X
 11:X
 11:C
-12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$6","c",{"children":[["$","$L15",null,{"initialTab":"skills"}],[["$","script","script-0",{"src":"/_next/static/chunks/2-7flfdxsgzlq.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0rzz4z-smneol.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$e"}}]]
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$6","c",{"children":[["$","$L15",null,{"initialTab":"skills"}],[["$","script","script-0",{"src":"/_next/static/chunks/2-7flfdxsgzlq.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/42jjyqktpx3-p.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$e"}}]]
 f:[["children",{"s":"skills","h":96,"d":{"r":["$","$6","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@10","v":"$11","s":"$e"},"c":"$Q12"}]]
-0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L3",null,{"loading":[["$","$L5","l",{}],[],[["$","script","script-0",{"src":"/_next/static/chunks/2lq0txdr9ocv3.js","async":true}]]],"children":["$","$6","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0k25hnq378xdh.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0jkwuun7x_wqm.js","async":true}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$7"}}]}],["$","body",null,{"className":"CtRvUW_variable antialiased","children":[["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","$Lc",null,{}],[]]}],null]}]]}]]}]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$6","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#121212"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Skills | Tahmid"}],["$","meta","1",{"name":"description","content":"Technical skills of Md. Tahmid Sarker Mahi (Tahmid Sarker): core concepts, frontend and backend technologies, and the tools used to ship web applications."}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e"]}]}],null]}],"$L3f"]}],"p":"$@40","v":null,"s":"$e"}},"a":"$@41","u":"$@42","b":"6_GecCxOZZFJXfrb1jJpc"}
-43:I[27201,["$1"],"IconMark"]
+0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L3",null,{"loading":[["$","$L5","l",{}],[],[["$","script","script-0",{"src":"/_next/static/chunks/2lq0txdr9ocv3.js","async":true}]]],"children":["$","$6","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0k25hnq378xdh.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0jkwuun7x_wqm.js","async":true}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$7"}}]}],["$","body",null,{"className":"CtRvUW_variable antialiased","children":[["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","$Lc",null,{}],[]]}],null]}]]}]]}]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$6","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#121212"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Skills | Tahmid"}],["$","meta","1",{"name":"description","content":"Technical skills of Md. Tahmid Sarker Mahi (Tahmid Sarker): core concepts, frontend and backend technologies, and the tools used to ship web applications."}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41","$L42"]}]}],null]}],"$L43"]}],"p":"$@44","v":null,"s":"$e"}},"a":"$@45","u":"$@46","b":"45A9HdEXcXa6pzgSMMYHM"}
+47:I[27201,["$1"],"IconMark"]
 18:null
 1e:["$","meta","2",{"name":"application-name","content":"Md. Tahmid Sarker Mahi Portfolio"}]
 1f:["$","link","3",{"rel":"author","href":"https://tahmid-sarker.github.io"}]
@@ -57,15 +57,19 @@ f:[["children",{"s":"skills","h":96,"d":{"r":["$","$6","c",{"children":[null,["$
 39:["$","meta","29",{"name":"twitter:image:alt","content":"Md. Tahmid Sarker Mahi, Software Engineer"}]
 3a:["$","meta","30",{"name":"twitter:image:width","content":"1200"}]
 3b:["$","meta","31",{"name":"twitter:image:height","content":"1291"}]
-3c:["$","link","32",{"rel":"icon","href":"/images/tahmid.png","type":"image/png"}]
-3d:["$","link","33",{"rel":"apple-touch-icon","href":"/images/tahmid.png"}]
-3e:["$","$L43","34",{}]
-3f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+3c:["$","link","32",{"rel":"shortcut icon","href":"/favicon.ico"}]
+3d:["$","link","33",{"rel":"icon","href":"/favicon.ico","sizes":"48x48"}]
+3e:["$","link","34",{"rel":"icon","href":"/icons/icon-32.png","sizes":"32x32","type":"image/png"}]
+3f:["$","link","35",{"rel":"icon","href":"/icons/icon-16.png","sizes":"16x16","type":"image/png"}]
+40:["$","link","36",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}]
+41:["$","link","37",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180","type":"image/png"}]
+42:["$","$L47","38",{}]
+43:["$","meta",null,{"name":"next-size-adjust","content":""}]
 e:300
-42:true
+46:true
 e:C
-41:0
+45:0
 10:"$undefined"
 d:"$undefined"
-40:"$undefined"
+44:"$undefined"
 19:"$undefined"
