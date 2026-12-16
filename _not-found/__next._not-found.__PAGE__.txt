@@ -1,8 +1,8 @@
 1:"/_next/static/chunks/0jkwuun7x_wqm.js"
 2:"LoadingBoundaryProvider"
 3:I[39756,["$1"],"$2"]
-4:"/_next/static/chunks/2lq0txdr9ocv3.js"
-5:I[46466,["$1","$4"],"PageSkeleton"]
+4:"/_next/static/chunks/0u9b66s3dsq-3.js"
+5:I[60547,["$1","$4"],"PageSkeleton"]
 6:"$Sreact.fragment"
 8:I[20899,["$1"],"default"]
 9:I[39756,["$1"],"default"]
@@ -16,57 +16,60 @@ c:I[29306,["$1","$b"],"default"]
 1b:I[97367,["$1"],"$1a"]
 1c:"MetadataBoundary"
 1d:I[97367,["$1"],"$1c"]
-:HL["/_next/static/chunks/0k25hnq378xdh.css","style"]
-7:T7ae,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://tahmid-sarker.github.io/#person","name":"Tahmid Sarker","alternateName":["tahmid-sarker"],"givenName":"Tahmid","familyName":"Sarker","jobTitle":"Software Engineer & Full Stack Developer","description":"Tahmid Sarker is a Software Engineer who turns real-world needs into fast, reliable, easy-to-use digital products.","url":"https://tahmid-sarker.github.io/","image":{"@type":"ImageObject","@id":"https://tahmid-sarker.github.io/#image","url":"https://tahmid-sarker.github.io/images/tahmid.png","caption":"Tahmid Sarker"},"email":"mailto:contact.tahmid.sarker@gmail.com","sameAs":["https://github.com/tahmid-sarker","https://www.linkedin.com/in/tahmid-sarker","https://www.facebook.com/tahmid.sarker","https://www.instagram.com/tahmid.sarker","https://www.youtube.com/@tahmid-sarker"],"worksFor":{"@type":"Organization","name":"ALOPOTH"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Daffodil International University"}],"knowsAbout":["Software Engineering","Full Stack Development","Web Development","React","Next.js","Node.js","TypeScript","JavaScript","Tailwind CSS","Express.js","MongoDB","PostgreSQL","REST APIs"]},{"@type":"WebSite","@id":"https://tahmid-sarker.github.io/#website","url":"https://tahmid-sarker.github.io/","name":"Tahmid Sarker","alternateName":["Tahmid Sarker Portfolio"],"description":"Tahmid Sarker is a Software Engineer who turns real-world needs into fast, reliable, easy-to-use digital products.","publisher":{"@id":"https://tahmid-sarker.github.io/#person"},"inLanguage":"en-US"},{"@type":"ProfilePage","@id":"https://tahmid-sarker.github.io/#webpage","url":"https://tahmid-sarker.github.io/","name":"Tahmid Sarker — Software Engineer Portfolio","isPartOf":{"@id":"https://tahmid-sarker.github.io/#website"},"about":{"@id":"https://tahmid-sarker.github.io/#person"},"mainEntity":{"@id":"https://tahmid-sarker.github.io/#person"},"inLanguage":"en-US"}]}e:X
+:HL["/_next/static/chunks/1iqj03f052fh1.css","style"]
+7:T843,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://tahmid-sarker.github.io/#person","name":"Tahmid Sarker","alternateName":["tahmid-sarker"],"givenName":"Tahmid","familyName":"Sarker","jobTitle":"Software Engineer & Full Stack Developer","description":"Tahmid Sarker is a Software Engineer at ALOPOTH in Dhaka, Bangladesh. Official website with profile, work experience, education, skills and projects.","url":"https://tahmid-sarker.github.io/","image":{"@type":"ImageObject","@id":"https://tahmid-sarker.github.io/#image","url":"https://tahmid-sarker.github.io/images/tahmid-sarker.jpg","caption":"Tahmid Sarker"},"email":"mailto:tahmid@engineer.com","sameAs":["https://github.com/tahmid-sarker","https://www.linkedin.com/in/tahmid-sarker","https://www.facebook.com/tahmid.sarker","https://www.instagram.com/tahmid.sarker","https://www.youtube.com/@tahmid-sarker"],"address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"worksFor":{"@type":"Organization","name":"ALOPOTH"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Daffodil International University"}],"knowsAbout":["Software Engineering","Full Stack Development","Web Development","React","Next.js","Node.js","TypeScript","JavaScript","Tailwind CSS","Express.js","MongoDB","PostgreSQL","REST APIs"]},{"@type":"WebSite","@id":"https://tahmid-sarker.github.io/#website","url":"https://tahmid-sarker.github.io/","name":"Tahmid Sarker","alternateName":["Tahmid Sarker Portfolio"],"description":"Tahmid Sarker is a Software Engineer at ALOPOTH in Dhaka, Bangladesh. Official website with profile, work experience, education, skills and projects.","publisher":{"@id":"https://tahmid-sarker.github.io/#person"},"inLanguage":"en-US"},{"@type":"ProfilePage","@id":"https://tahmid-sarker.github.io/#webpage","url":"https://tahmid-sarker.github.io/","name":"Tahmid Sarker — Software Engineer Portfolio","isPartOf":{"@id":"https://tahmid-sarker.github.io/#website"},"about":{"@id":"https://tahmid-sarker.github.io/#person"},"mainEntity":{"@id":"https://tahmid-sarker.github.io/#person"},"inLanguage":"en-US"}]}e:X
 11:X
 11:C
 12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$6","c",{"children":[["$","$L13",null,{"Component":"$c","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@14","$@15"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/2eck0j3-m8ash.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$e"}}]]
 f:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$6","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@10","v":"$11","s":"$e"},"c":"$Q12"}]]
-0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L3",null,{"loading":[["$","$L5","l",{}],[],[["$","script","script-0",{"src":"/_next/static/chunks/2lq0txdr9ocv3.js","async":true}]]],"children":["$","$6","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0k25hnq378xdh.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0jkwuun7x_wqm.js","async":true}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$7"}}]}],["$","body",null,{"className":"CtRvUW_variable antialiased","children":[["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","$Lc",null,{}],[]]}],null]}]]}]]}]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$6","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#121212"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tahmid Sarker | Software Engineer"}],["$","meta","1",{"name":"description","content":"Tahmid Sarker is a Software Engineer who turns real-world needs into fast, reliable, easy-to-use digital products."}],["$","meta","2",{"name":"application-name","content":"Tahmid Sarker Portfolio"}],["$","link","3",{"rel":"author","href":"https://tahmid-sarker.github.io"}],["$","meta","4",{"name":"author","content":"Tahmid Sarker"}],["$","link","5",{"rel":"manifest","href":"/manifest.json"}],["$","meta","6",{"name":"keywords","content":"Tahmid Sarker,Tahmid,tahmid-sarker,Tahmid Sarker portfolio,Tahmid Sarker Software Engineer,Next.js Developer,Node.js Developer,TypeScript,Frontend Engineer,Backend Engineer,web developer portfolio"}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f"]}]}],null]}],"$L40"]}],"p":"$@41","v":null,"s":"$e"}},"a":"$@42","u":"$@43","b":"MILUo20T25Nu1fCS9PmCT"}
-44:I[27201,["$1"],"IconMark"]
+0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L3",null,{"loading":[["$","$L5","l",{}],[],[["$","script","script-0",{"src":"/_next/static/chunks/0u9b66s3dsq-3.js","async":true}]]],"children":["$","$6","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1iqj03f052fh1.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0jkwuun7x_wqm.js","async":true}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$7"}}]}],["$","body",null,{"className":"CtRvUW_variable antialiased","children":[["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","$Lc",null,{}],[]]}],null]}]]}]]}]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$6","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#121212"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tahmid Sarker | Software Engineer"}],["$","meta","1",{"name":"description","content":"Tahmid Sarker is a Software Engineer at ALOPOTH in Dhaka, Bangladesh. Official website with profile, work experience, education, skills and projects."}],["$","meta","2",{"name":"application-name","content":"Tahmid Sarker Portfolio"}],["$","link","3",{"rel":"author","href":"https://tahmid-sarker.github.io"}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41","$L42"]}]}],null]}],"$L43"]}],"p":"$@44","v":null,"s":"$e"}},"a":"$@45","u":"$@46","b":"migKy-UPwiIUIz8_1uTCn"}
+47:I[27201,["$1"],"IconMark"]
 14:{}
 15:"$12:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 18:null
-1e:["$","meta","7",{"name":"creator","content":"Tahmid Sarker"}]
-1f:["$","meta","8",{"name":"publisher","content":"Tahmid Sarker"}]
-20:["$","meta","9",{"name":"robots","content":"index, follow"}]
-21:["$","meta","10",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
-22:["$","meta","11",{"name":"category","content":"technology"}]
-23:["$","link","12",{"rel":"canonical","href":"https://tahmid-sarker.github.io/"}]
-24:["$","meta","13",{"property":"og:title","content":"Tahmid Sarker | Software Engineer"}]
-25:["$","meta","14",{"property":"og:description","content":"Tahmid Sarker is a Software Engineer who turns real-world needs into fast, reliable, easy-to-use digital products."}]
-26:["$","meta","15",{"property":"og:url","content":"https://tahmid-sarker.github.io/"}]
-27:["$","meta","16",{"property":"og:site_name","content":"Tahmid Sarker"}]
-28:["$","meta","17",{"property":"og:locale","content":"en_US"}]
-29:["$","meta","18",{"property":"og:image","content":"https://tahmid-sarker.github.io/images/og-image.png"}]
-2a:["$","meta","19",{"property":"og:image:width","content":"1200"}]
-2b:["$","meta","20",{"property":"og:image:height","content":"1291"}]
-2c:["$","meta","21",{"property":"og:image:alt","content":"Tahmid Sarker — Software Engineer"}]
-2d:["$","meta","22",{"property":"og:type","content":"profile"}]
-2e:["$","meta","23",{"property":"profile:first_name","content":"Tahmid"}]
-2f:["$","meta","24",{"property":"profile:last_name","content":"Sarker"}]
-30:["$","meta","25",{"property":"profile:username","content":"tahmid-sarker"}]
-31:["$","meta","26",{"property":"profile:gender","content":"male"}]
-32:["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}]
-33:["$","meta","28",{"name":"twitter:title","content":"Tahmid Sarker | Software Engineer"}]
-34:["$","meta","29",{"name":"twitter:description","content":"Tahmid Sarker is a Software Engineer who turns real-world needs into fast, reliable, easy-to-use digital products."}]
-35:["$","meta","30",{"name":"twitter:image","content":"https://tahmid-sarker.github.io/images/og-image.png"}]
-36:["$","meta","31",{"name":"twitter:image:alt","content":"Tahmid Sarker — Software Engineer"}]
-37:["$","meta","32",{"name":"twitter:image:width","content":"1200"}]
-38:["$","meta","33",{"name":"twitter:image:height","content":"1291"}]
-39:["$","link","34",{"rel":"shortcut icon","href":"/favicon.ico"}]
-3a:["$","link","35",{"rel":"icon","href":"/favicon.ico","sizes":"48x48"}]
-3b:["$","link","36",{"rel":"icon","href":"/icons/icon-32.png","sizes":"32x32","type":"image/png"}]
-3c:["$","link","37",{"rel":"icon","href":"/icons/icon-16.png","sizes":"16x16","type":"image/png"}]
-3d:["$","link","38",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}]
-3e:["$","link","39",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180","type":"image/png"}]
-3f:["$","$L44","40",{}]
-40:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1e:["$","meta","4",{"name":"author","content":"Tahmid Sarker"}]
+1f:["$","link","5",{"rel":"manifest","href":"/manifest.json"}]
+20:["$","meta","6",{"name":"keywords","content":"Tahmid Sarker,Tahmid,tahmid-sarker,Tahmid Sarker portfolio,Tahmid Sarker Software Engineer,Next.js Developer,Node.js Developer,TypeScript,Frontend Engineer,Backend Engineer,web developer portfolio"}]
+21:["$","meta","7",{"name":"creator","content":"Tahmid Sarker"}]
+22:["$","meta","8",{"name":"publisher","content":"Tahmid Sarker"}]
+23:["$","meta","9",{"name":"robots","content":"index, follow"}]
+24:["$","meta","10",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
+25:["$","meta","11",{"name":"category","content":"technology"}]
+26:["$","link","12",{"rel":"canonical","href":"https://tahmid-sarker.github.io"}]
+27:["$","meta","13",{"property":"og:title","content":"Tahmid Sarker | Software Engineer"}]
+28:["$","meta","14",{"property":"og:description","content":"Tahmid Sarker is a Software Engineer at ALOPOTH in Dhaka, Bangladesh. Official website with profile, work experience, education, skills and projects."}]
+29:["$","meta","15",{"property":"og:url","content":"https://tahmid-sarker.github.io"}]
+2a:["$","meta","16",{"property":"og:site_name","content":"Tahmid Sarker"}]
+2b:["$","meta","17",{"property":"og:locale","content":"en_US"}]
+2c:["$","meta","18",{"property":"og:image","content":"https://tahmid-sarker.github.io/images/og-image.jpg"}]
+2d:["$","meta","19",{"property":"og:image:width","content":"1200"}]
+2e:["$","meta","20",{"property":"og:image:height","content":"1291"}]
+2f:["$","meta","21",{"property":"og:image:alt","content":"Tahmid Sarker — Software Engineer"}]
+30:["$","meta","22",{"property":"og:type","content":"profile"}]
+31:["$","meta","23",{"property":"profile:first_name","content":"Tahmid"}]
+32:["$","meta","24",{"property":"profile:last_name","content":"Sarker"}]
+33:["$","meta","25",{"property":"profile:username","content":"tahmid-sarker"}]
+34:["$","meta","26",{"property":"profile:gender","content":"male"}]
+35:["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}]
+36:["$","meta","28",{"name":"twitter:title","content":"Tahmid Sarker | Software Engineer"}]
+37:["$","meta","29",{"name":"twitter:description","content":"Tahmid Sarker is a Software Engineer at ALOPOTH in Dhaka, Bangladesh. Official website with profile, work experience, education, skills and projects."}]
+38:["$","meta","30",{"name":"twitter:image","content":"https://tahmid-sarker.github.io/images/og-image.jpg"}]
+39:["$","meta","31",{"name":"twitter:image:alt","content":"Tahmid Sarker — Software Engineer"}]
+3a:["$","meta","32",{"name":"twitter:image:width","content":"1200"}]
+3b:["$","meta","33",{"name":"twitter:image:height","content":"1291"}]
+3c:["$","link","34",{"rel":"shortcut icon","href":"/favicon.ico"}]
+3d:["$","link","35",{"rel":"icon","href":"/favicon.ico","sizes":"48x48"}]
+3e:["$","link","36",{"rel":"icon","href":"/icons/icon-32.png","sizes":"32x32","type":"image/png"}]
+3f:["$","link","37",{"rel":"icon","href":"/icons/icon-16.png","sizes":"16x16","type":"image/png"}]
+40:["$","link","38",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}]
+41:["$","link","39",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180","type":"image/png"}]
+42:["$","$L47","40",{}]
+43:["$","meta",null,{"name":"next-size-adjust","content":""}]
 e:300
-43:true
+46:true
 e:C
-42:0
+45:0
 10:"$undefined"
 d:"$undefined"
-41:"$undefined"
+44:"$undefined"
 19:"$undefined"
