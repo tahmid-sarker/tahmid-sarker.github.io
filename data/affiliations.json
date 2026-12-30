@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "position": "Member",
+    "organization": "Data Science Club",
+    "startDate": "Apr 2022",
+    "endDate": "Sep 2022"
+  },
+  {
+    "id": 2,
+    "position": "Competitive Programmer",
+    "organization": "Association for Computing Machinery",
+    "startDate": "Apr 2022",
+    "endDate": "Sep 2022"
+  },
+  {
+    "id": 3,
+    "position": "Co-founder",
+    "organization": "Ahoban Social & Cultural Organization",
+    "startDate": "Oct 2016",
+    "endDate": "Present"
+  },
+  {
+    "id": 4,
+    "position": "YES Friends",
+    "organization": "Transparency International Bangladesh",
+    "startDate": "Mar 2016",
+    "endDate": "Jan 2018"
+  }
+]

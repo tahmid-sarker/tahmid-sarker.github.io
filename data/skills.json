@@ -1,0 +1,57 @@
+{
+  "core_concepts": {
+    "title": "Core",
+    "items": [
+      "Go",
+      "JavaScript",
+      "TypeScript",
+      "Java",
+      "C/C++",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "Design Patterns",
+      "Clean Architecture"
+    ]
+  },
+  "frontend": {
+    "title": "Frontend",
+    "items": [
+      "React",
+      "Next.js",
+      "Redux",
+      "Tailwind CSS",
+      "HTML",
+      "CSS",
+      "React Native"
+    ]
+  },
+  "backend": {
+    "title": "Backend",
+    "items": [
+      "Go (Gin)",
+      "Node.js",
+      "Express",
+      "NestJS",
+      "REST API",
+      "GraphQL",
+      "JWT",
+      "PostgreSQL",
+      "MongoDB",
+      "MySQL",
+      "Redis",
+      "RabbitMQ"
+    ]
+  },
+  "others": {
+    "title": "Tools",
+    "items": [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Postman",
+      "Firebase",
+      "Vercel"
+    ]
+  }
+}

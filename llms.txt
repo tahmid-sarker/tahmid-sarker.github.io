@@ -1,0 +1,54 @@
+# Tahmid Sarker
+
+> Tahmid Sarker is a Software Engineer at ALOPOTH in Dhaka, Bangladesh. Official website with profile, work experience, education, skills and projects.
+
+## About
+I'm Tahmid. Behind every good result is a person who needed something and someone who stopped to understand it, and that is where my work begins. I ask who will be affected and what gets in their way, then choose the simplest solution that will hold up.
+
+I take responsibility for a result from the first conversation until it reaches its users and keeps working. Security, privacy and fairness shape my decisions from the start, and when something goes wrong I own it and fix it. I explain things in plain words and learn quickly. I measure good work by the difference it makes in daily life.
+
+That is the kind of work I want to be known for, and I will keep working to deserve it.
+
+## Experience
+- Full Stack Engineer, ALOPOTH (Dec 2026 to Present)
+- Frontend Developer, ALOPOTH (May 2026 to Nov 2026)
+- Intern, ALOPOTH (Feb 2026 to Apr 2026)
+- MERN Stack Developer, DeshIT-BD (Nov 2025 to Dec 2025)
+- Trainee Web Developer, Programming Hero (Jan 2025 to Oct 2025)
+
+## Education
+- Master of Science in Software Engineering, Daffodil International University
+- Bachelor of Science in Software Engineering, Daffodil International University
+
+## Skills
+- Core: Go, JavaScript, TypeScript, Java, C/C++, Data Structures, Algorithms, OOP, Design Patterns, Clean Architecture
+- Frontend: React, Next.js, Redux, Tailwind CSS, HTML, CSS, React Native
+- Backend: Go (Gin), Node.js, Express, NestJS, REST API, GraphQL, JWT, PostgreSQL, MongoDB, MySQL, Redis, RabbitMQ
+- Tools: Git, GitHub, Docker, Postman, Firebase, Vercel
+
+## Projects
+- Bangal: A local client's e-commerce platform for premium Bangladeshi organic products. https://bangal-bazar.web.app
+- Bangal Admin Panel: Admin dashboard for managing Bangal's products, orders, and customers. https://bangal-admin.web.app
+- Industry ERP: ERP system for managing sales, purchases, inventory, and accounting. https://industry-erp.web.app
+- Wincasoft: A local client's software company website. https://wincasoft.com
+- Wincasoft CMS: Content management system for updating the Wincasoft website. https://cms.wincasoft.com
+- AlphaTrack: A German client's tracking and analytics platform for enterprise performance monitoring. https://alphatrack.app
+- Matrimonial: A matchmaking platform with user dashboard for Bengali singles and families. https://bengal-matrimony.web.app
+- Job Hunt: A job portal with dashboard for job seekers and employers. https://job-hunt-sync.web.app
+- Reviewers: A product rating and service review platform with user dashboard. https://rate-cloud.web.app
+- Gardeners: A marketplace connecting gardening professionals with clients. https://gardener-connect.web.app
+
+## Organizations
+- Member, Data Science Club
+- Competitive Programmer, Association for Computing Machinery
+- Co-founder, Ahoban Social & Cultural Organization
+- YES Friends, Transparency International Bangladesh
+
+## Contact
+- Website: https://tahmid-sarker.github.io/
+- Email: tahmid@engineer.com
+- LinkedIn: https://www.linkedin.com/in/tahmid-sarker
+- GitHub: https://github.com/tahmid-sarker
+- YouTube: https://www.youtube.com/@tahmid-sarker
+- Facebook: https://www.facebook.com/tahmid.sarker
+- Instagram: https://www.instagram.com/tahmid.sarker

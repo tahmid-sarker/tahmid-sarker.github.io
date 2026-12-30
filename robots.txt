@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://tahmid-sarker.github.io
+Sitemap: https://tahmid-sarker.github.io/sitemap.xml

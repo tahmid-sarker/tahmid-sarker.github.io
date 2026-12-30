@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "degree": "Master of Science",
+    "major": "Software Engineering",
+    "institution": "Daffodil International University",
+    "location": "Dhaka, Bangladesh",
+    "startDate": "Jan 2027",
+    "endDate": "Jul 2028",
+    "logo": "images/education/diu.png",
+    "courses": [
+      "Applied Machine Learning",
+      "Software Design",
+      "DevOps",
+      "Requirements & Modeling",
+      "Software Project Management",
+      "Cloud Architecture"
+    ]
+  },
+  {
+    "id": 2,
+    "degree": "Bachelor of Science",
+    "major": "Software Engineering",
+    "institution": "Daffodil International University",
+    "location": "Dhaka, Bangladesh",
+    "startDate": "Nov 2019",
+    "endDate": "Mar 2024",
+    "logo": "images/education/diu.png",
+    "courses": [
+      "Data Structures",
+      "Database Systems",
+      "Design Patterns",
+      "Operating Systems",
+      "Computer Networking",
+      "Software Architecture",
+      "Software Quality Assurance",
+      "Algorithms Design & Analysis",
+      "Information System Security",
+      "Artificial Intelligence"
+    ]
+  }
+]
